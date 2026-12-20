@@ -626,3 +626,8 @@ a {
         padding: 22px;
     }
 }
+
+/* Doctor Requirement: Homepage Images Opacity */
+.home-page img {
+    opacity: 0.5;
+}
